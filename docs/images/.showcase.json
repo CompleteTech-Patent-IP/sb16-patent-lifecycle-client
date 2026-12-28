@@ -1,0 +1,149 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.",
+   "icon_sha256": "14d4337ca0150f2cbec3609bcf3854637650d0c0a8ac3278afa6b8b3e76c1e8e",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": "1540867f2e54c01fcb6d136adba1870ce2661cb6234dbcbeee7fad2fb1222fc2",
+   "owner": "CompleteTech-Patent-IP",
+   "repo": "sb16-patent-lifecycle-client",
+   "topics": [
+    "complete-tech",
+    "completetech",
+    "patents",
+    "pdf-lib",
+    "react",
+    "typescript",
+    "uspto",
+    "vite",
+    "web-app"
+   ],
+   "type": "web-app",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "a0a91e962e17f9cfa7e602e556305357c8a1e27ce2a794ed561ca8a80cc05fbe"
+   },
+   "assets/banner.jpg": {
+    "sha256": "b90780e7cfaa463fc9f27091c4f8d8273c82dad3b9b004adb065f3dfaaa33d21"
+   },
+   "docs/images/banner.png": {
+    "sha256": "4de6a8e095935a510e92b0d03c77f28d1d242478e9dadf5c70089691a1d0afe5"
+   },
+   "docs/images/card.svg": {
+    "sha256": "746f97a47f31caec14b947953eb53ed9eb6d8097c9f8262bf6c2701b90ca6da0"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "c44a6892ae8ec9cc8e76f8495c69ee36096129aa167a828c9d6cb9b2094b8d73",
+ "inputs": {
+  "description": "Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.",
+  "icon_sha256": "14d4337ca0150f2cbec3609bcf3854637650d0c0a8ac3278afa6b8b3e76c1e8e",
+  "language": "TypeScript",
+  "license": "MIT",
+  "override_sha256": "1540867f2e54c01fcb6d136adba1870ce2661cb6234dbcbeee7fad2fb1222fc2",
+  "owner": "CompleteTech-Patent-IP",
+  "repo": "sb16-patent-lifecycle-client",
+  "topics": [
+   "complete-tech",
+   "completetech",
+   "patents",
+   "pdf-lib",
+   "react",
+   "typescript",
+   "uspto",
+   "vite",
+   "web-app"
+  ],
+  "type": "web-app",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 145536,
+   "chips": [
+    {
+     "box": [
+      520,
+      252.1,
+      253.5,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "PDF stays in the browser"
+    },
+    {
+     "box": [
+      785.5,
+      252.1,
+      129.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "TypeScript"
+    },
+    {
+     "box": [
+      927.3,
+      252.1,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "c44a6892ae8ec9cc8e76f8495c69ee36096129aa167a828c9d6cb9b2094b8d73",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1262354805,
+   "scale": 2,
+   "sha256": "4de6a8e095935a510e92b0d03c77f28d1d242478e9dadf5c70089691a1d0afe5"
+  },
+  "card.svg": {
+   "bytes": 26689,
+   "fingerprint": "c44a6892ae8ec9cc8e76f8495c69ee36096129aa167a828c9d6cb9b2094b8d73",
+   "repository_id": 1262354805,
+   "sha256": "746f97a47f31caec14b947953eb53ed9eb6d8097c9f8262bf6c2701b90ca6da0"
+  }
+ },
+ "provenance": {
+  "fingerprint": "c44a6892ae8ec9cc8e76f8495c69ee36096129aa167a828c9d6cb9b2094b8d73",
+  "first_run_at": "2026-12-28T23:03:00Z",
+  "last_changed_at": "2026-12-28T23:03:00Z",
+  "last_run_at": "2026-12-28T23:03:00Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Patent-IP/sb16-patent-lifecycle-client",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
